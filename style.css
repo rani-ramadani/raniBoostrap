@@ -1,0 +1,93 @@
+.banner {
+    background: url("https://lh3.googleusercontent.com/pw/AP1GczPvMyVFr7LHOHRlRLguwcQGibpABmjZr9C8rVmU4pUAbAZWj9hW_douzni7Oz-AgcSphPEAyfkg5QLdvn0fMWirvVHhu0qHYzB4kO24BUAVTz_wGWUkoSVEVhMkbXHH59LBIBueHh-Ya48jpQq2sB_U=w1427-h945-s-no-gm?authuser=0") 
+    no-repeat center center;
+    background-size: cover;
+    padding-top: 20%;
+    padding-bottom: 20%;
+    color: wheat;
+}
+
+.Lingkaran{
+display: inline-block;
+border-radius: 50%;
+width: 150px;
+margin: auto;
+height: 150px;
+color: white;
+background-color: brown;
+}
+
+.Lingkaran i {
+    position: relative;
+    top: 30px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.sambutan-box {
+  background: #ffffff;       /* warna kotak */
+  padding: 25px;
+  border-radius: 12px;       /* sudut melengkung */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15); /* efek bayangan */
+  max-width: 1000px;
+  margin: 30px auto;         /* posisi tengah + jarak atas bawah */
+}
+
+.jurusan {
+  text-align: center;
+  margin: 40px auto;
+  max-width: 1000px;
+  font-family: sans-serif;
+}
+
+.jurusan h2 {
+  margin-bottom: 30px;
+  color: #0a74da;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.card img {
+  max-width: 80px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  margin: 5px 0;
+}
+
+.card p {
+  font-size: 14px;
+  color: #555;
+}
+
+
